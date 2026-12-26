@@ -1,36 +1,122 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nigeria Economic Insights Dashboard 🇳🇬
 
-## Getting Started
+An interactive economic dashboard that visualizes Nigeria's key economic indicators using World Bank data and AI-generated insights.
 
-First, run the development server:
+## 🚀 Live Demo
+
+[View Live Dashboard](https://nigeria-economic-dashboard-three.vercel.app/)
+
+## 📸 Screenshots & Demo
+
+### Desktop View
+![Desktop Dashboard](./assets/desktop-dashboard.png)
+
+### Mobile View
+![Mobile Dashboard](./assets/mobile-dashboard.png)
+
+### Demo Video
+[Watch the Dashboard Demo](./assets/dashboard-demo.mp4)
+
+## ✨ Features
+
+- **GDP Growth:** Visualizes Nigeria's annual GDP growth.
+- **Inflation:** Displays historical inflation trends.
+- **Population:** Tracks population changes over time.
+- **Unemployment:** Visualizes unemployment trends.
+- **AI Economic Insights:** Uses AI to summarize economic data, identify patterns, explain implications, and highlight important cautions.
+- **Interactive Charts:** Displays economic trends using responsive line charts.
+- **Responsive Design:** Supports desktop, tablet, and mobile screens.
+- **Live Data:** Retrieves economic indicators from the World Bank API.
+
+## 🛠️ Technologies Used
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Recharts
+- Vercel AI SDK
+- OpenAI API
+- Zod
+- World Bank API
+
+## ⚙️ Getting Started
+
+Follow these instructions to run the project locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/inioluwa-dev-hub/nigeria-economic-dashboard.git
+```
+
+### 2. Navigate into the project
+
+```bash
+cd nigeria-economic-dashboard
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env.local` file in the project root.
+
+Add your OpenAI API key:
+
+```env
+OPENAI_API_KEY=your_api_key_here
+```
+
+Never commit your actual API key to GitHub.
+
+### 5. Start the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🧠 Key Technical Decisions
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Used the World Bank API as the source of economic data.
+- Used Next.js server-side data fetching to retrieve economic indicators.
+- Used Recharts to create responsive data visualizations.
+- Used the Vercel AI SDK with OpenAI to generate structured economic insights.
+- Used Zod to define and validate the AI response structure.
+- Kept the OpenAI API key on the server rather than exposing it in client-side code.
+- Included error handling for unavailable economic data and failed AI requests.
 
-## Learn More
+## ♿ Accessibility
 
-To learn more about Next.js, take a look at the following resources:
+The dashboard uses a responsive layout and clear content sections.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Screen-reader compatibility and formal accessibility testing have not yet been fully evaluated.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## ⚠️ Limitations
 
-## Deploy on Vercel
+- Economic data availability depends on the World Bank API.
+- Different indicators may have different latest available reporting years.
+- AI-generated insights are explanatory summaries and should not be treated as definitive economic conclusions.
+- The dashboard does not establish causal relationships between economic indicators.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🔮 Future Improvements
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Add more Nigerian economic indicators.
+- Introduce date-range filters.
+- Add downloadable charts and reports.
+- Improve accessibility testing.
+- Add historical comparisons and more advanced data analysis.
+
+## 📊 Data Source
+
+[World Bank Open Data](https://data.worldbank.org/country/nigeria)
+
+## 📄 License
+
+This project is licensed under the MIT License.
